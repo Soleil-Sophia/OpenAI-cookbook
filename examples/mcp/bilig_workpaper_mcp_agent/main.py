@@ -15,6 +15,7 @@ SUMMARY_RANGE = "Summary!A1:B5"
 INPUT_SHEET = "Inputs"
 INPUT_CELL = "B3"
 NEW_WIN_RATE = 0.4
+DEFAULT_OPENAI_MODEL = "gpt-5.4"
 
 ALLOWED_TOOLS = [
     "list_sheets",
@@ -129,7 +130,7 @@ async def run_agent(workpaper_path: Path) -> str:
                 "Expected ARR plus whether persistence was verified."
             ),
             mcp_servers=[server],
-            model=os.environ.get("OPENAI_MODEL", "gpt-5.4"),
+            model=os.environ.get("OPENAI_MODEL", DEFAULT_OPENAI_MODEL),
             model_settings=ModelSettings(tool_choice="required"),
         )
 

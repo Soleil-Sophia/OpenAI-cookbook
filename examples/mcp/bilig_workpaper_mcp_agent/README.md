@@ -32,6 +32,7 @@ Optional agent run:
 
 ```bash
 export OPENAI_API_KEY=...
+export OPENAI_MODEL=gpt-5.4
 export RUN_OPENAI_AGENT=1
 python main.py
 ```
